@@ -1,81 +1,81 @@
 {
-  "generated_at": "2026-10-30T01:35:43+00:00",
-  "n_tickers": 52,
+  "generated_at": "2026-11-30T16:44:37+00:00",
+  "n_tickers": 51,
   "horizons": {
     "court": {
       "days": 5,
-      "ic_mean": -0.0882,
-      "ic_tstat": -4.2,
-      "n_periods": 103,
+      "ic_mean": -0.0851,
+      "ic_tstat": -4.12,
+      "n_periods": 107,
       "by_verdict": {
         "D\u00e9favorable": {
-          "mean_return": 0.0071,
-          "hit_rate": 0.5375,
-          "n": 4759
+          "mean_return": 0.0075,
+          "hit_rate": 0.5367,
+          "n": 4902
         },
         "Favorable": {
-          "mean_return": 0.005,
-          "hit_rate": 0.4225,
-          "n": 8287
+          "mean_return": 0.004,
+          "hit_rate": 0.4158,
+          "n": 8384
         },
         "Neutre": {
-          "mean_return": -0.0006,
-          "hit_rate": 0.4386,
-          "n": 12824
+          "mean_return": -0.0008,
+          "hit_rate": 0.4364,
+          "n": 13092
         }
       },
-      "unconditional_mean_return": 0.0026,
-      "unconditional_hit_rate": 0.4516
+      "unconditional_mean_return": 0.0023,
+      "unconditional_hit_rate": 0.4485
     },
     "moyen": {
       "days": 21,
-      "ic_mean": -0.0145,
-      "ic_tstat": -0.31,
-      "n_periods": 24,
+      "ic_mean": -0.02,
+      "ic_tstat": -0.43,
+      "n_periods": 25,
       "by_verdict": {
         "D\u00e9favorable": {
-          "mean_return": 0.0034,
-          "hit_rate": 0.4992,
-          "n": 4860
+          "mean_return": 0.0021,
+          "hit_rate": 0.4993,
+          "n": 5456
         },
         "Favorable": {
-          "mean_return": 0.0377,
-          "hit_rate": 0.494,
-          "n": 7498
+          "mean_return": 0.0369,
+          "hit_rate": 0.4913,
+          "n": 7328
         },
         "Neutre": {
-          "mean_return": 0.0016,
-          "hit_rate": 0.4177,
-          "n": 12680
+          "mean_return": 0.0006,
+          "hit_rate": 0.4171,
+          "n": 12778
         }
       },
-      "unconditional_mean_return": 0.0127,
-      "unconditional_hit_rate": 0.4563
+      "unconditional_mean_return": 0.0113,
+      "unconditional_hit_rate": 0.4559
     },
     "long": {
       "days": 63,
-      "ic_mean": 0.0714,
-      "ic_tstat": 1.6,
+      "ic_mean": 0.0745,
+      "ic_tstat": 1.74,
       "n_periods": 8,
       "by_verdict": {
         "D\u00e9favorable": {
-          "mean_return": -0.0119,
-          "hit_rate": 0.3632,
-          "n": 4430
+          "mean_return": -0.0218,
+          "hit_rate": 0.3428,
+          "n": 4708
         },
         "Favorable": {
-          "mean_return": 0.1118,
-          "hit_rate": 0.5408,
-          "n": 8385
+          "mean_return": 0.1055,
+          "hit_rate": 0.5332,
+          "n": 8211
         },
         "Neutre": {
-          "mean_return": 0.033,
-          "hit_rate": 0.4606,
-          "n": 10039
+          "mean_return": 0.0269,
+          "hit_rate": 0.4423,
+          "n": 10501
         }
       },
-      "unconditional_mean_return": 0.0532,
-      "unconditional_hit_rate": 0.4712
+      "unconditional_mean_return": 0.0447,
+      "unconditional_hit_rate": 0.4542
     }
   }
 }
